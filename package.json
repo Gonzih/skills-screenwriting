@@ -1,0 +1,24 @@
+{
+  "name": "@gonzih/skills-screenwriting",
+  "version": "1.0.0",
+  "description": "Screenwriting skills for Claude Code — scene outlines, coverage reports, pitch treatments, and dialogue punch-up",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "screenwriting",
+    "screenplay",
+    "film",
+    "tv",
+    "writing"
+  ],
+  "author": "gonzih",
+  "license": "MIT",
+  "files": [
+    "skills",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gonzih/skills-screenwriting"
+  }
+}
