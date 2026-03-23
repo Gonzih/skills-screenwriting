@@ -1,6 +1,6 @@
 {
   "name": "@gonzih/skills-screenwriting",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Screenwriting skills for Claude Code — scene outlines, coverage reports, pitch treatments, and dialogue punch-up",
   "keywords": [
     "claude-code",

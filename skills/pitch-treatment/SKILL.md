@@ -45,3 +45,9 @@ Write compelling pitch treatments for TV series, limited series, and feature fil
 - Write in present tense, active voice, with the energy of the show itself.
 - Avoid passive constructions and hedging language.
 - The treatment should feel like the show; match genre voice (e.g., a horror treatment should unsettle).
+
+## Live Data Sources
+
+- **Film festival submission requirements** — publicly listed submission guidelines from Sundance, Tribeca, SXSW, and other major festivals
+- **WGA pitch document standards** — Writers Guild of America publicly available pitch and treatment format guidance
+- **Netflix/HBO pitch deck formats** — publicly available pitch deck examples and format guides from streamers and premium cable networks
