@@ -45,3 +45,10 @@ Button: She flips the card. We can't read it yet.
 - Keep each scene outline to ~150 words max; depth is for the beat sheet phase.
 - Every scene should change the value charge (positive → negative or vice versa).
 - If the user has an existing outline, critique it before rewriting.
+
+## Live Data Sources
+
+- **Save the Cat beat sheet framework** — Blake Snyder's publicly documented 15-beat structure used widely in Hollywood development
+- **Hero's Journey academic resources** — Joseph Campbell's monomyth framework (public domain scholarship)
+- **IMDB plot structure data** — public IMDB API for referencing real film plot summaries and structure patterns
+- **TVTropes story patterns** — tvtropes.org community-documented narrative patterns and genre conventions (public)

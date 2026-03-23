@@ -67,3 +67,9 @@ There's pepper too. Full range of condiments.
 ```
 
 Offer to do multiple passes with different tonal registers (dryer, warmer, funnier, darker) on request.
+
+## Live Data Sources
+
+- **Screenplay database excerpts** — IMSDB.com (Internet Movie Script Database, publicly accessible screenplay texts)
+- **Character voice analysis patterns** — publicly available screenwriting craft resources on voice differentiation
+- **Hemingway readability scoring API** — hemingwayapp.com readability metrics for assessing dialogue clarity and sentence rhythm

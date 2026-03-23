@@ -44,3 +44,10 @@ Write professional script coverage in the format used by studios, agencies, and 
 2. If only a partial script is provided, note the scope of the coverage.
 3. Produce the full coverage report in order.
 4. Offer a one-page "executive summary" version on request.
+
+## Live Data Sources
+
+- **Fountain markup spec** — fountain.io (public specification for plain-text screenplay format)
+- **WGA format standards** — Writers Guild of America publicly available formatting guidelines
+- **Final Draft file format patterns** — public documentation and community references for .fdx format conventions
+- **Script Magazine style guides** — publicly available articles on professional screenplay formatting and coverage standards
